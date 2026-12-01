@@ -60,6 +60,11 @@ header.site{position:sticky;top:0;z-index:50;background:var(--card);border-botto
 /* Hero layout, badge, reach list & sample carousel (home) */
 .eyebrow.badge{display:inline-block;border:2px solid var(--maroon);border-radius:999px;
   padding:10px 22px;background:#FBF1F1;font-size:16px;font-weight:800}
+.what-we-do{list-style:none;margin:6px 0 18px;display:grid;gap:8px}
+.what-we-do li{position:relative;padding-left:42px;font-size:30px;line-height:1.25;font-weight:800;color:var(--maroon-dark)}
+.what-we-do li::before{content:"\2713";position:absolute;left:0;top:2px;color:var(--maroon);font-weight:800;font-size:28px}
+.hero-kicker{font-size:22px;font-weight:600;color:var(--muted);max-width:700px;margin:0 0 20px}
+@media(max-width:640px){.what-we-do li{font-size:24px;padding-left:36px}}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:34px}}
 .reach{list-style:none;margin:4px 0 30px;display:grid;gap:13px;max-width:640px}
