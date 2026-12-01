@@ -58,8 +58,8 @@ header.site{position:sticky;top:0;z-index:50;background:var(--card);border-botto
 .press-lines span:nth-child(3){width:54px;background:var(--grey)}
 
 /* Hero layout, badge, reach list & sample carousel (home) */
-.eyebrow.badge{display:inline-block;border:1.5px solid var(--maroon);border-radius:999px;
-  padding:6px 16px;background:#FBF1F1;font-size:12.5px}
+.eyebrow.badge{display:inline-block;border:2px solid var(--maroon);border-radius:999px;
+  padding:10px 22px;background:#FBF1F1;font-size:16px;font-weight:800}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:34px}}
 .reach{list-style:none;margin:4px 0 30px;display:grid;gap:13px;max-width:640px}
