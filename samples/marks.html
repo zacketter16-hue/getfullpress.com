@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Samples for Marks Law Group — Full Press Marketing</title>
+<meta name="description" content="A sample carousel Full Press Marketing made for Marks Law Group, P.C. — built from their own October 19 post.">
+<link rel="icon" href="../favicon.ico">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="topbar">You&rsquo;re paying too much for marketing. <a href="../contact.html">Book a fit call &rarr;</a></div>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="../index.html"><img src="../images/fpm-logo-primary-light.png" alt="Full Press Marketing"></a>
+    <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav nav').classList.toggle('open')">&#9776;</button>
+    <nav>
+      <a href="../services.html">Services</a>
+      <a href="../how-it-works.html">How It Works</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+      <a class="btn" href="../contact.html">Book a fit call</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow badge">Samples &mdash; made for Marks Law Group, P.C.</p>
+    <h1>Made for Marks Law Group.</h1>
+    <p class="sub">We took your October 19 post &mdash; &ldquo;The Insurance Company Called. You Don&rsquo;t Have to Guess.&rdquo; &mdash; and turned it into a swipeable carousel. This is the kind of thing we&rsquo;d make for you daily. Nothing here is published anywhere. Tell us what to change &mdash; or what to make next.</p>
+    <div class="cta-row">
+      <a class="btn" href="../contact.html">Book a fit call</a>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>Carousel</h2>
+    <p class="lede">One swipeable carousel &mdash; the format your feed doesn&rsquo;t have yet. Tap through it.</p>
+    <div class="work-grid">
+      <div class="car">
+        <div class="car-track" id="carM1">
+          <img src="../images/marks-1.jpg" alt="Carousel, slide 1 of 8: The insurance company called — you don't have to guess." loading="lazy">
+          <img src="../images/marks-2.jpg" alt="Carousel, slide 2 of 8: 01 — Be accurate. Say what you know, nothing more." loading="lazy">
+          <img src="../images/marks-3.jpg" alt="Carousel, slide 3 of 8: 02 — Keep records. Save everything the insurer sends." loading="lazy">
+          <img src="../images/marks-4.jpg" alt="Carousel, slide 4 of 8: 03 — Read before signing. Read it before you sign it." loading="lazy">
+          <img src="../images/marks-5.jpg" alt="Carousel, slide 5 of 8: 04 — Get guidance. A serious claim is more than forms." loading="lazy">
+          <img src="../images/marks-6.jpg" alt="Carousel, slide 6 of 8: The free consultation — bring the insurer's letters, leave with a plan." loading="lazy">
+          <img src="../images/marks-7.jpg" alt="Carousel, slide 7 of 8: Results — $40M+ recovered, including $1.125M trip and fall." loading="lazy">
+          <img src="../images/marks-8.jpg" alt="Carousel, slide 8 of 8: Tell us what happened — (516) 687-9763." loading="lazy">
+        </div>
+        <div class="car-ui">
+          <button type="button" class="car-btn" onclick="slideCar('carM1',-1)" aria-label="Previous slide">&#8249;</button>
+          <span class="car-meta"><span class="car-dots"></span><span class="car-count"></span><span class="car-hint">Swipe or tap through &rarr;</span></span>
+          <button type="button" class="car-btn" onclick="slideCar('carM1',1)" aria-label="Next slide">&#8250;</button>
+        </div>
+        <p class="car-cap"><strong>&ldquo;4 things the insurer asked you to sign.&rdquo;</strong> 8 slides.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>Like what you see?</h2>
+      <p>This is a sample &mdash; made to show what yours could look like. Tell us what to change, or what to make next on a 30-minute fit call.</p>
+      <a class="btn" href="../contact.html">Book a fit call</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="inner">
+      <img src="../images/fpm-logo-primary-dark.png" alt="Full Press Marketing">
+      <nav>
+        <a href="../services.html">Services</a>
+        <a href="../how-it-works.html">How It Works</a>
+        <a href="../about.html">About</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+    </div>
+    <div class="legal">
+      Full Press Marketing LLC &middot; New York &amp; Connecticut, serving clients nationwide &middot;
+      <a href="mailto:zack@getfullpress.com">zack@getfullpress.com</a><br>
+      Samples made for Marks Law Group, P.C. Marketing services only. Results vary; we do not guarantee rankings, leads, or revenue.
+    </div>
+  </div>
+</footer>
+<script>
+function slideCar(id,dir){var t=document.getElementById(id);if(!t)return;var w=t.clientWidth;var n=t.children.length;var i=Math.round(t.scrollLeft/w)+dir;i=Math.max(0,Math.min(n-1,i));t.scrollTo({left:i*w,behavior:'smooth'});}
+document.querySelectorAll('.car-track').forEach(function(t){
+  var car=t.closest('.car');if(!car)return;
+  var meta=car.querySelector('.car-meta');if(!meta)return;
+  var dots=meta.querySelector('.car-dots');var count=meta.querySelector('.car-count');
+  var n=t.children.length;
+  for(var i=0;i<n;i++){dots.appendChild(document.createElement('i'));}
+  function upd(){var i=Math.round(t.scrollLeft/t.clientWidth);i=Math.max(0,Math.min(n-1,i));
+    Array.prototype.forEach.call(dots.children,function(d,j){d.className=j===i?'on':'';});
+    count.textContent='Slide '+(i+1)+' of '+n;}
+  t.addEventListener('scroll',upd,{passive:true});upd();
+});
+</script>
+</body>
+</html>
