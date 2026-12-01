@@ -60,6 +60,7 @@ header.site{position:sticky;top:0;z-index:50;background:var(--card);border-botto
 /* Hero layout, badge, reach list & sample carousel (home) */
 .eyebrow.badge{display:inline-block;border:2px solid var(--maroon);border-radius:999px;
   padding:10px 22px;background:#FBF1F1;font-size:16px;font-weight:800}
+/* Hero "What We Do" list */
 .what-we-do{list-style:none;margin:6px 0 18px;display:grid;gap:8px}
 .what-we-do li{position:relative;padding-left:42px;font-size:30px;line-height:1.25;font-weight:800;color:var(--maroon-dark)}
 .what-we-do li::before{content:"\2713";position:absolute;left:0;top:2px;color:var(--maroon);font-weight:800;font-size:28px}
@@ -229,3 +230,8 @@ footer.site img{height:58px;width:auto}
 footer.site a{color:#fff;text-decoration:none}
 footer.site nav{display:flex;gap:22px;flex-wrap:wrap;font-weight:600;font-size:15px}
 footer.site .legal{border-top:1px solid rgba(255,255,255,.18);padding:18px 0 26px;font-size:13.5px;color:#C9A8A8}
+
+/* Three tiers */
+.tiers .tier-price{font-size:18px;color:var(--maroon-dark);margin:6px 0 10px}
+.tiers .tier-price strong{font-size:26px}
+.tiers .tier.popular{border:2px solid var(--maroon)}
