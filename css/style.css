@@ -116,6 +116,11 @@ section.block .lede{color:var(--muted);max-width:720px;margin-bottom:30px}
 .card p{color:var(--muted);font-size:15.5px}
 .math{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
 .math .card strong.big{font-size:26px;color:var(--maroon-dark);display:block;margin-bottom:6px}
+.math .card .posts{font-size:19px;font-weight:800;color:var(--maroon-dark);margin:0 0 10px}
+.math .card ul.ticks{list-style:none;margin:4px 0 0;padding:0}
+.math .card ul.ticks li{color:var(--muted);font-size:15.5px;padding:5px 0 5px 24px;position:relative}
+.math .card ul.ticks li::before{content:"✓";position:absolute;left:2px;color:var(--maroon);font-weight:800}
+.math .card ul.ticks li strong{color:var(--maroon-dark)}
 
 /* Offer strip */
 .offer{background:var(--maroon-dark);color:#fff;border-radius:var(--radius);padding:38px 34px;text-align:center}
